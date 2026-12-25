@@ -1,46 +1,44 @@
-# Hi, I'm Omar Ameer
+# Hi, I'm Omar Ameer 👋
 
-A dedicated software enthusiast with a strong foundation in **problem solving** and **software engineering**, deeply passionate about creating immersive games and pursuing a career in **Game Development** 🎮.
+Software developer focused on building reliable applications across systems, backend, and web technologies. I combine solid programming fundamentals with modern **AI agent workflows** to ship cleaner code, debug faster, and automate repetitive engineering tasks.
 
 ---
 
-## 📌 Experience
+### 🚀 Featured Project
 
-* **Experience Officer** — MQR
-  * Facilitating high-quality customer experience and managing community space operations.
-  * Coordinating logistics and support for events and workplace client needs.
-  * Optimizing operational workflows and communication channels.
+#### 📌 [Plants vs. Zombies](https://github.com/OmarAmeerr/Plants-vs-Zombies)
+> *A recreation of the classic lane-based tower defense game featuring strategic plant placement, wave-based zombie spawning, and resource management.*
 
-## 🚀 Projects
+- **What I built:** A playable game loop with grid-based plant placement, sun resource collection, projectile collision detection, and progressively harder zombie waves.
+- **Key highlights:** Applied object-oriented programming (inheritance and polymorphism) to manage distinct plant and zombie behaviors cleanly while maintaining smooth frame updates and game state transitions.
+- **Tech used:** `C++` · `OOP` · `Git` *(replace with the exact language and library you used, e.g., Java / JavaFX, C++ / SFML, or Python / Pygame)*
 
-* **Smart Room**
-  * Built an automated environment control system integrated with hardware sensors and logic routines.
-  * Designed automated controls for device triggers, monitoring, and state management.
+[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=OmarAmeerr&repo=Plants-vs-Zombies&theme=tokyonight)](https://github.com/OmarAmeerr/Plants-vs-Zombies)
 
-* **Dead City Survival** — Text-Based Zombie Dungeon Crawler
-  * Developed a text-based RPG set in a post-apocalyptic, zombie-infested city.
-  * Implemented inventory mechanics, weapon stats (firearms/guns), and damage calculations against varied zombie enemy types.
-  * Built dungeon traversal logic with branching survival paths and resource management.
+### 🛠️ Tech Stack & Experience
 
-## 💻 Tools & Technologies
+**Languages**
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Assembly](https://img.shields.io/badge/Assembly-4EAA25?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 🎓 Education
+**Tools & Workflows**
 
-* **Bachelor of Computer Science** — [Misr International University]
-  * *Relevant Coursework:* Data Structures & Algorithms · Object-Oriented Programming (OOP) · Assembly & Computer Architecture
-<!--
-**OmarAmeerr/OmarAmeerr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-000000?style=for-the-badge&logo=openai&logoColor=white)
 
-Here are some ideas to get you started:
+- **Core Programming:** Object-oriented design, data structures, and scripting across **C++**, **Java**, and **Python**.
+- **Data & Web:** Relational database design and querying with **SQL**, paired with clean, responsive layouts in **HTML & CSS**.
+- **Version Control:** Branching, pull requests, conflict resolution, and collaborative workflows using **Git**.
+- **AI-Assisted Engineering:** Effective use of **AI coding agents** for rapid prototyping, refactoring, test generation, and debugging while maintaining strict code review and architectural ownership.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📫 Connect With Me
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameer.omar91000@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-ameer-cs/)
